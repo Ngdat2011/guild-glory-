@@ -1,0 +1,67 @@
+{
+  "8506204826": {
+    "unique_device_id": "Google|5bac8e36-3a81-4201-a022-dd167a739911",
+    "brand": "Samsung",
+    "model": "SM-G998B",
+    "gpu_renderer": "Adreno (TM) 660",
+    "system_software": "Android OS 12 / API-31",
+    "screen_width": 1440,
+    "screen_height": 2400,
+    "screen_dpi": "305",
+    "memory": 5792,
+    "processor_details": "ARM64 FP ASIMD AES | 2755 | 11",
+    "client_ip": "109.171.191.34"
+  },
+  "8506204809": {
+    "unique_device_id": "Google|d75bd980-5257-4e2f-8db6-e7d874741c33",
+    "brand": "OPPO",
+    "model": "CPH2611",
+    "gpu_renderer": "Adreno (TM) 720",
+    "system_software": "Android OS 14 / API-34",
+    "screen_width": 1080,
+    "screen_height": 1600,
+    "screen_dpi": "403",
+    "memory": 4643,
+    "processor_details": "ARM64 FP ASIMD AES | 2595 | 10",
+    "client_ip": "135.48.19.127"
+  },
+  "8506204861": {
+    "unique_device_id": "Google|dd79c5d4-0401-4a04-af86-d2fa2eb81f92",
+    "brand": "Samsung",
+    "model": "SM-G998B",
+    "gpu_renderer": "Adreno (TM) 660",
+    "system_software": "Android OS 12 / API-31",
+    "screen_width": 1080,
+    "screen_height": 1600,
+    "screen_dpi": "321",
+    "memory": 4838,
+    "processor_details": "ARM64 FP ASIMD AES | 2915 | 8",
+    "client_ip": "146.184.69.147"
+  },
+  "8506204836": {
+    "unique_device_id": "Google|86e5d25a-a6a4-4dba-b0fc-44fb703916a4",
+    "brand": "Realme",
+    "model": "RMX3700",
+    "gpu_renderer": "Mali-G710",
+    "system_software": "Android OS 14 / API-34",
+    "screen_width": 1080,
+    "screen_height": 3200,
+    "screen_dpi": "365",
+    "memory": 4123,
+    "processor_details": "ARM64 FP ASIMD AES | 2601 | 7",
+    "client_ip": "148.126.186.118"
+  },
+  "8506204773": {
+    "unique_device_id": "Google|e148c4cd-327b-4243-8ba3-bb978f009da9",
+    "brand": "OnePlus",
+    "model": "CPH2451",
+    "gpu_renderer": "Adreno (TM) 740",
+    "system_software": "Android OS 13 / API-33",
+    "screen_width": 1080,
+    "screen_height": 3200,
+    "screen_dpi": "316",
+    "memory": 3024,
+    "processor_details": "ARM64 FP ASIMD AES | 2942 | 11",
+    "client_ip": "127.170.213.62"
+  }
+}
